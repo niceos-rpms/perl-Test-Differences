@@ -1,0 +1,116 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-test-differences:perl-test-differences:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "coreutils",
+      "make",
+      "perl",
+      "perl(B::Deparse)",
+      "perl(Capture::Tiny) >= 0.24",
+      "perl(Carp)",
+      "perl(Data::Dumper) >= 2.126",
+      "perl(Exporter)",
+      "perl(ExtUtils::MakeMaker) >= 6.76",
+      "perl(Pod::Coverage) >= 0.18",
+      "perl(Test::Builder)",
+      "perl(Test::More) >= 0.88",
+      "perl(Test::Pod) >= 1.22",
+      "perl(Test::Pod::Coverage) >= 1.08",
+      "perl(Text::Diff) >= 1.43",
+      "perl(lib)",
+      "perl(strict)",
+      "perl(warnings)"
+    ],
+    "Requires": [
+      "perl(B::Deparse)",
+      "perl(Text::Diff) >= 1.43"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-Test-Differences@0.7200-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "5a84ae383900c447370db955b5523e28d7b41cc7c8df0741ba2656f830cc4041",
+  "metadata_format": 2,
+  "package_dir": "perl-Test-Differences",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-Test-Differences.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "Test-Differences-0.72.tar.gz",
+        "gost12": "e9c897a67a2bd2e0dde726ff25ce8e17dd01dc6f1fdb3b7e3be9a2c5d5add302",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "Test-Differences-0.72.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/modules/by-module/Test/Test-Differences-0.72.tar.gz",
+        "sha256": "648844b9dcb7dae6f9b5a15c9359d0f09de247a624b65c4620ebff249558f913",
+        "size": 15469,
+        "token": "https://cpan.metacpan.org/modules/by-module/Test/Test-Differences-0.72.tar.gz",
+        "wanted": "Test-Differences-0.72.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.7200-1",
+    "gost12": "376ad18dea9b572cca029e6e6e006ec5cddd4117d165416060eda11d274df97d",
+    "license": "GPL-1.0-or-later OR Artistic-1.0-Perl",
+    "name_tag": "perl-Test-Differences",
+    "preprocessed_sha256": "f542adce9ecfd5a7c15ff64933730fb006b8526dd2c08bfbf46679a46c40a939",
+    "release": "1",
+    "sha256": "c93b4cfedb18ba6bd126a4467eaa3f21b74630d66ba9b430b9e75443176cb65d",
+    "summary": "Show differences in tests (diff)",
+    "url": "https://metacpan.org/release/Test-Differences",
+    "version": "0.7200"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}

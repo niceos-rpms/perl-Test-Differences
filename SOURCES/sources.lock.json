@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "Test-Differences-0.72.tar.gz",
+      "gost12": "e9c897a67a2bd2e0dde726ff25ce8e17dd01dc6f1fdb3b7e3be9a2c5d5add302",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "Test-Differences-0.72.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/modules/by-module/Test/Test-Differences-0.72.tar.gz",
+      "sha256": "648844b9dcb7dae6f9b5a15c9359d0f09de247a624b65c4620ebff249558f913",
+      "size": 15469,
+      "token": "https://cpan.metacpan.org/modules/by-module/Test/Test-Differences-0.72.tar.gz",
+      "wanted": "Test-Differences-0.72.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-Test-Differences",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.7200-1",
+    "name": "perl-Test-Differences",
+    "release": "1",
+    "version": "0.7200"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-Test-Differences.spec",
+    "gost12": "376ad18dea9b572cca029e6e6e006ec5cddd4117d165416060eda11d274df97d",
+    "preprocessed_sha256": "f542adce9ecfd5a7c15ff64933730fb006b8526dd2c08bfbf46679a46c40a939",
+    "sha256": "c93b4cfedb18ba6bd126a4467eaa3f21b74630d66ba9b430b9e75443176cb65d"
+  }
+}

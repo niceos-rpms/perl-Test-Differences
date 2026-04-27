@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Test-Differences"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Test-Differences",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Test-Differences"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.7200-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "c93b4cfedb18ba6bd126a4467eaa3f21b74630d66ba9b430b9e75443176cb65d"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "5a84ae383900c447370db955b5523e28d7b41cc7c8df0741ba2656f830cc4041"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Test-Differences@0.7200-1",
+      "type": "library",
+      "version": "0.7200-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "648844b9dcb7dae6f9b5a15c9359d0f09de247a624b65c4620ebff249558f913"
+        }
+      ],
+      "name": "Test-Differences-0.72.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/modules/by-module/Test/Test-Differences-0.72.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Test-Differences-0.72.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Test-Differences"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Test-Differences",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Test-Differences"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.7200-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "c93b4cfedb18ba6bd126a4467eaa3f21b74630d66ba9b430b9e75443176cb65d"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "5a84ae383900c447370db955b5523e28d7b41cc7c8df0741ba2656f830cc4041"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Test-Differences@0.7200-1",
+      "type": "library",
+      "version": "0.7200-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
